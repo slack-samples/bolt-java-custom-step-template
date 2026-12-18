@@ -17,7 +17,7 @@ mvn --batch-mode spotless:check
 mvn --batch-mode test -Dspotless.apply.skip
 ```
 
-Run `gradle spotlessApply` or `mvn spotless:apply` to fix formatting.
+Run `mvn spotless:apply` to fix formatting. `gradle spotlessApply` fixes Java too, but only the Maven config formats Markdown the way `mvn --batch-mode spotless:check` expects.
 
 ## Code Style
 
